@@ -2,10 +2,27 @@
 
 ## 1. Số tệp phông ở thẻ Network (lọc Font, tắt bộ nhớ đệm)
 
-| Trang | Số tệp tải về | Tên các tệp |
-|---|---|---|
-| index.html | 5 | ... |
-| dat-lich.html | 2 | ... |
+| Trang | Số tệp tải về |
+|---|---|
+| index.html | 5 |
+| dat-lich.html | 6 |
+
+Tên các tệp của index.html:
+
+1. or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbPa4J_7WTFCW.woff2 (5,4 kB)
+2. or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbPa4J_HWTA.woff2 (22,0 kB)
+3. wlpwgwvFAVdoq2_v-6QU.woff2 (39,7 kB)
+4. wlpwgwvFAVdoq2_v9aQU4Wc.woff2 (34,5 kB)
+5. wlpwgwvFAVdoq2_v9KQU4Wc.woff2 (13,9 kB)
+
+Tên các tệp của dat-lich.html:
+
+1. or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbPa4J_7WTFCW.woff2 (5,4 kB)
+2. or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbPa4J__WTFCW.woff2 (19,1 kB)
+3. or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbPa4J_HWTA.woff2 (22,0 kB)
+4. wlpwgwvFAVdoq2_v-6QU.woff2 (39,7 kB)
+5. wlpwgwvFAVdoq2_v9aQU4Wc.woff2 (34,5 kB)
+6. wlpwgwvFAVdoq2_v9KQU4Wc.woff2 (13,9 kB)
 
 ## 2. Rendered Fonts
 
